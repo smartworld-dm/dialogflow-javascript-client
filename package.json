@@ -33,8 +33,8 @@
     "webpack-dev-server": "^2.2.0"
   },
   "scripts": {
-    "start": "webpack-dev-server",
-    "build": "webpack && webpack --env.streamless && webpack --env.compress && webpack --env.streamless --env.compress && rimraf ./srces6 && tsc -p ./tsconfig.es6src.json",
+    "start": "node init && webpack-dev-server",
+    "build": "node init && webpack && webpack --env.streamless && webpack --env.compress && webpack --env.streamless --env.compress && rimraf ./srces6 && tsc -p ./tsconfig.es6src.json",
     "test": "karma start"
   },
   "repository": {
