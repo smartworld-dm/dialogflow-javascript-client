@@ -11,8 +11,8 @@
     "webpack-dev-server": "^2.2.0"
   },
   "scripts": {
-    "build": "webpack",
-    "start": "webpack-dev-server"
+    "build": "node init && webpack",
+    "start": "node init && webpack-dev-server"
   },
   "repository": {
     "type": "git",
