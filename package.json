@@ -3,8 +3,7 @@
   "version": "2.0.0-beta.21",
   "description": "Javascript SDK for https://api.ai/",
   "main": "index",
-  "dependencies": {
-  },
+  "dependencies": {},
   "devDependencies": {
     "@types/chai": "^3.4.35",
     "@types/es6-promise": "0.0.32",
@@ -32,8 +31,8 @@
     "webpack-dev-server": "^2.4.5"
   },
   "scripts": {
-    "start": "webpack-dev-server --port 8002",
-    "build": "webpack && webpack --env.compress && rimraf ./es6 && tsc -p ./tsconfig.es6.json",
+    "start": "node init && webpack-dev-server --port 8002",
+    "build": "node init && webpack && webpack --env.compress && rimraf ./es6 && tsc -p ./tsconfig.es6.json",
     "test": "karma start"
   },
   "repository": {
